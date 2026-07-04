@@ -1,0 +1,32 @@
+name: atac_seq
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pyyaml>=6.0
+  - snakemake-minimal
+  - pandas
+  - numpy
+  - r-base=4.3
+  - r-optparse
+  - r-tidyverse
+  - bioconductor-chipseeker
+  - bioconductor-genomicfeatures
+  - bioconductor-genomicranges
+  - bioconductor-rtracklayer
+  - bioconductor-txdb.hsapiens.ucsc.hg38.knowngene
+  - fastqc
+  - fastp
+  - bowtie2
+  - samtools
+  - bedtools
+  - macs3
+  - deeptools
+  - meme
+  - bioconductor-biostrings
+  - bioconductor-bsgenome
+  - pip:
+      - typing_extensions>=4.0; python_version < "3.11"

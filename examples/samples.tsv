@@ -1,0 +1,3 @@
+sample_id	condition	read1	read2
+Tcell_female_activated	activated	/home/Life2406/ZJY/ATAC_seq/data/raw/ENCSR411NFB/ENCFF712AOJ.fastq.gz	/home/Life2406/ZJY/ATAC_seq/data/raw/ENCSR411NFB/ENCFF591FPO.fastq.gz
+Tcell_female_unactivated	unactivated	/home/Life2406/ZJY/ATAC_seq/data/raw/ENCSR102RXG/ENCFF668KMF.fastq.gz	/home/Life2406/ZJY/ATAC_seq/data/raw/ENCSR102RXG/ENCFF122XHY.fastq.gz

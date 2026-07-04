@@ -1,0 +1,58 @@
+project_name: atacseq_demo
+genome_name: hg38
+
+# Reference genome and annotation files
+bowtie2_index: data/refs/hg38/bowtie2/hg38
+genome_fasta: data/refs/hg38/hg38.fa
+genome_size: hs
+effective_genome_size: 2913022398
+gtf: data/refs/hg38/gencode.v49.basic.annotation.gtf
+tss_bed: data/refs/hg38/hg38_tss.bed
+blacklist_bed: data/refs/hg38/ENCFF356LFX.bed
+chrom_sizes: data/refs/hg38/hg38.chrom.sizes
+
+# Output and parallelism
+output_dir: output
+threads: 8
+alignmentsieve_threads: 1
+
+# Read filtering
+qc_min_mapq: 30
+qc_fragment_max: 1000
+fragment_bin_size: 1000
+mito_chr_name: chrM
+
+# Peak calling
+macs3_qvalue: 0.01
+# macs3_extsize:
+use_shifted_bam_for_peak_calling: false
+
+# Pipeline switches
+enable_adapter_trim: true
+remove_mito: true
+remove_duplicates: true
+generate_fragment_size_qc: true
+generate_fingerprint_qc: true
+generate_tss_profile: true
+
+# Downstream analysis
+skip_motif: false
+skip_annotation: false
+max_peaks_for_motif: 500
+motif_db: data/refs/hg38/JASPAR2024_CORE_human.meme
+
+# External tools
+tools:
+  fastqc: fastqc
+  fastp: fastp
+  bowtie2: bowtie2
+  samtools: samtools
+  bedtools: bedtools
+  macs3: macs3
+  bamcoverage: bamCoverage
+  compute_matrix: computeMatrix
+  plot_profile: plotProfile
+  plot_fingerprint: plotFingerprint
+  alignmentsieve: alignmentSieve
+  meme_chip: meme-chip
+  rscript: Rscript

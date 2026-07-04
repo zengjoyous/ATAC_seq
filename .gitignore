@@ -1,0 +1,95 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Conda / local environments
+.conda/
+.mamba/
+.venv/
+venv/
+env/
+*.conda
+*.mamba
+
+# Workflow/runtime metadata
+.snakemake/
+.snakemake_timestamp
+.ipynb_checkpoints/
+
+# Local Codex / agent state
+.agents/
+.codex/
+
+# Project outputs and downloaded data
+output/
+data/raw/
+data/intermediate/
+data/processed/
+
+# Large sequencing and genomic result files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+*.bw
+*.bigWig
+*.bedGraph
+*.bedgraph
+*.bedpe
+*.narrowPeak
+*.broadPeak
+*.bigBed
+
+# Logs, cluster outputs, and temporary files
+*.log
+*.err
+*.out
+slurm-*.out
+*.tmp
+*.temp
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep repository source/configuration files explicit
+!README.md
+!Snakefile
+!environment.yml
+!examples/
+!examples/config.yaml
+!examples/samples.tsv
+!scripts/
+!scripts/*.py
+!scripts/*.R
+!src/
+!src/*.py
